@@ -1,0 +1,92 @@
+{
+  "site_id": "l1-20261220-h-hard-scifi-megastructures",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "pages": [
+    {
+      "path": "Hard_science_fiction_and_the_engin_9f8825.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "Hard_science_fiction_and_the_engin_9f8825_index.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    },
+    {
+      "path": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3.md",
+      "status": "clean",
+      "audit": {
+        "schema_version": 1,
+        "landmark_sequence": [],
+        "top_level_count": 0,
+        "landmark_evidence": [],
+        "violations": [
+          {
+            "code": "no_landmarks_found",
+            "detail": "no banner/main/contentinfo region found in page HTML",
+            "evidence_truncated": false
+          }
+        ],
+        "violation_count": 1,
+        "evidence_truncated": false,
+        "verdict": "landmark_order_violation"
+      },
+      "translated_from": "no_landmarks_found"
+    }
+  ]
+}

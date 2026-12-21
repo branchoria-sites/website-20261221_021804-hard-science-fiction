@@ -1,0 +1,317 @@
+{
+  "site_id": "l1-20261220-h-hard-scifi-megastructures",
+  "status": "measured",
+  "pages_read": 4,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Hard_science_fiction_and_the_engin_9f8825.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can Megastructures Move From Hard SF to Engineering?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 875,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1020,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1933,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What “hard” means at planetary scale",
+            "position": 7343,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Four designs, four different bottlenecks",
+            "position": 11051,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The limits that actually bind: strength, heat and stability",
+            "position": 17966,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What the fiction gets right—and what it quietly invents",
+            "position": 23068,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "A plausibility ladder—and four questions to ask",
+            "position": 29404,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 39257,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Futuristic Megastructure City Tower Framed Wall Art Poster Canvas Print Picture",
+            "position": 45092,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Megastructure Framed Wall Art Poster Canvas Print Picture",
+            "position": 50531,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Megastructure continues 3 Framed Wall Art Poster Canvas Print Picture",
+            "position": 55587,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Favela Sci-Fi Megastructure Wall Art Poster Print Home Decor Gift Idea",
+            "position": 60247,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 64493,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Dyson Swarms vs Shells: What Physics Allows",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 555,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 700,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1688,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The verdict in four comparisons",
+            "position": 8062,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why a swarm is the more defensible proposal",
+            "position": 15558,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why a solid shell and a Ringworld are not engineering forecasts",
+            "position": 20771,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Infrared searches: the swarm leaves a detectable signature",
+            "position": 28624,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How hard SF uses the difference",
+            "position": 31455,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would change the verdict",
+            "position": 37584,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 43193,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 11,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Hard_science_fiction_and_the_engin_9f8825_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Hard science fiction and the engineering of megast: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Hard science fiction and the engineering of megast",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can a Space Elevator Ever Be Built?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 396,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 541,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 1531,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The tether decision in one comparison",
+            "position": 11710,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Why taper and load decide the material question",
+            "position": 24281,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Climbers, power and maintenance make the tether a system",
+            "position": 30762,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Fiction’s material fix versus current research",
+            "position": 36468,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What would change the engineering verdict",
+            "position": 42307,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 47821,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 10,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

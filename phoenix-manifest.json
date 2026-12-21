@@ -1,0 +1,120 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l1-20261220-h-hard-scifi-megastructures",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Megastructure Limits",
+    "canonical_url": "",
+    "description": "Practical guides on Megastructure Limits, organized for fast browsing and comparison.",
+    "primary_focus_id": "science",
+    "focus_ids": [
+      "science",
+      "technology"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-f0f6c3275bd5cdec95a1",
+  "previous_release_id": "release-f0f6c3275bd5cdec95a1",
+  "generated_at": "2026-12-21T02:16:07Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "l1-20261220-h-hard-scifi-megastructures:page:d728a63e3df7e18b81d16c88",
+      "logical_id": "hard-science-fiction-and-the-engin-9f8825",
+      "identity_source": "article_manifest",
+      "canonical_url": "/hard-science-fiction-and-the-engineering/",
+      "title": "Can Megastructures Move From Hard SF to Engineering?",
+      "summary": "Hard science fiction treats megastructures less as scenery than as stress tests. The question is not simply whether a Ringworld or a Dyson sphere is possible, but which parts are ordinary engineering, which are plausible but unbuilt, and which depend on materials or control systems nobody has demonstrated.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "hard-science-fiction-and-the-engineering-of-megast"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:879e518b350e810c961e4694c8c0639272e5edb28bceec801c7c3e42bce37c40",
+      "reconciliation_fingerprint": "sha256:56f770dff43ad102e0e38d529e4e980a2b957415de8dadea8313a948726101f5",
+      "updated_at": "2026-12-21T02:14:36Z"
+    },
+    {
+      "id": "l1-20261220-h-hard-scifi-megastructures:page:ad334c2f49657aae0261d3f8",
+      "logical_id": "hard-science-fiction-and-the-engin-9f8825-dyson-swarm-physics-4f05ca",
+      "identity_source": "article_manifest",
+      "canonical_url": "/dyson-swarms/",
+      "title": "Dyson Swarms vs Shells: What Physics Allows",
+      "summary": "A Dyson swarm is a cloud of independent collectors, while a solid Dyson shell or Ringworld needs physics fiction rarely supplies.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-h-hard-scifi-megastructures:page:d728a63e3df7e18b81d16c88"
+      },
+      "tags": [
+        "hard-science-fiction-and-the-engineering-of-megast",
+        "dyson-swarms"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:d318e6144527f16f570cc2ba7fb1e1b1303a6c83eca66fded32dbc940a28b448",
+      "reconciliation_fingerprint": "sha256:980020876d102ce1064766e6b68cc204c29f76a868a2a8a0ec481e206103ce26",
+      "updated_at": "2026-12-21T02:14:40Z"
+    },
+    {
+      "id": "l1-20261220-h-hard-scifi-megastructures:page:b62aa65837d508d5a2f1f982",
+      "logical_id": "hard-science-fiction-and-the-engin-9f8825:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "/hard-science-fiction-and-the-engineering-of-megast/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Hard science fiction and the engineering of megast, covering Dyson Swarms and Space Elevators.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-h-hard-scifi-megastructures:page:d728a63e3df7e18b81d16c88"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:7406e95c53b5d4db067a6a831092c4bfbec711538eb1af51841a33405bc3eb62",
+      "reconciliation_fingerprint": "sha256:556f61d3a696e8f0db7a77ab99f8a85e746056dabefe6a7dca33e4a8230a952c",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "l1-20261220-h-hard-scifi-megastructures:page:387b723f5445a1b3ab1eb682",
+      "logical_id": "hard-science-fiction-and-the-engin-9f8825-space-elevator-limits-2ee9d3",
+      "identity_source": "article_manifest",
+      "canonical_url": "/space-elevators/",
+      "title": "Space Elevators",
+      "summary": "A space elevator depends on a tether light and strong enough to hold itself up, a limit fiction often solves with invented materials.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-h-hard-scifi-megastructures:page:d728a63e3df7e18b81d16c88"
+      },
+      "tags": [
+        "hard-science-fiction-and-the-engineering-of-megast",
+        "space-elevators"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:f4a47330748a72b6ef97029ac941c81904d9df3e25bd17dc03b9bf4220e32721",
+      "reconciliation_fingerprint": "sha256:68737aa21289e91c532b1cde32a23d4ac9f4aedf28408b8a333873e0628b3346",
+      "updated_at": "2026-12-21T02:14:46Z"
+    }
+  ]
+}

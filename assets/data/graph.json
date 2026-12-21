@@ -1,0 +1,814 @@
+{
+ "nodes": [
+  {
+   "id": "/hard-science-fiction-and-the-engineering/",
+   "label": "Can Megastructures Move From Hard SF to Engineering?",
+   "kind": "page",
+   "words": 1233
+  },
+  {
+   "id": "/dyson-swarms/",
+   "label": "Dyson Swarms vs Shells: What Physics Allows",
+   "kind": "page",
+   "words": 961
+  },
+  {
+   "id": "/space-elevators/",
+   "label": "Can a Space Elevator Ever Be Built?",
+   "kind": "page",
+   "words": 956
+  }
+ ],
+ "edges": [
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "/dyson-swarms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "/space-elevators/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Ringworld",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://danielarthursmith.com/megastructures-hard-sf-anthology/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://scifilogic.com/biggest-megastructure-in-science-fiction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Kardashev_scale",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Kardashev_scale",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://www.numberanalytics.com/blog/megastructures-in-science-fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Ringworld",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Ringworld",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Ringworld",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Ringworld",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://danielarthursmith.com/megastructures-hard-sf-anthology/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://scifilogic.com/biggest-megastructure-in-science-fiction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/The_Quantum_Thief",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Ringworld",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Ringworld",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Ringworld",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+   "kind": "cites"
+  },
+  {
+   "source": "/hard-science-fiction-and-the-engineering/",
+   "target": "https://en.wikipedia.org/wiki/Kardashev_scale",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "/hard-science-fiction-and-the-engineering/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "/space-elevators/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://arxiv.org/abs/2109.11443",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://www.sciencefocus.com/space/dyson-spheres",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://silentguardianbooks.com/dyson-swarm-vs-dyson-sphere/",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://doi.org/10.1515/9781400848362-019",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://arxiv.org/abs/2109.11443",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://doi.org/10.1515/9781400848362-019",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://www.sciencefocus.com/space/dyson-spheres",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://arxiv.org/abs/2109.11443",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://arxiv.org/abs/2109.11443",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://arxiv.org/abs/2109.11443",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://www.sciencefocus.com/space/dyson-spheres",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://doi.org/10.1515/9781400848362-019",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://doi.org/10.1515/9781400848362-019",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://doi.org/10.1515/9781400848362-019",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://doi.org/10.1515/9781400848362-019",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://www.sciencefocus.com/space/dyson-spheres",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://www.sciencefocus.com/space/dyson-spheres",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://silentguardianbooks.com/dyson-swarm-vs-dyson-sphere/",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://silentguardianbooks.com/what-is-a-dyson-sphere/",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://scifi2go.com/concepts/what-is-a-dyson-sphere/",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://arxiv.org/abs/2109.11443",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://doi.org/10.1515/9781400848362-019",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://arxiv.org/abs/2109.11443",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://arxiv.org/abs/2109.11443",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "kind": "cites"
+  },
+  {
+   "source": "/dyson-swarms/",
+   "target": "https://arxiv.org/abs/2109.11443",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "/dyson-swarms/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "/hard-science-fiction-and-the-engineering/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.isec.org/space-elevator-tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.isec.org/tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0094576523001704",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://doi.org/10.2514/6.1989-1580",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://doi.org/10.2514/6.1989-1614",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0094576523001704",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://doi.org/10.2514/6.1989-1580",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://doi.org/10.2514/6.1989-1614",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.isec.org/space-elevator-tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.isec.org/tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.isec.org/space-elevator-tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.isec.org/tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0094576523001704",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://doi.org/10.2514/6.1989-1580",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://doi.org/10.2514/6.1989-1614",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.isec.org/space-elevator-tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0094576523001704",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://doi.org/10.2514/6.1989-1580",
+   "kind": "cites"
+  },
+  {
+   "source": "/space-elevators/",
+   "target": "https://doi.org/10.2514/6.1989-1614",
+   "kind": "cites"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+[
+ {
+  "year": 1964,
+  "date": "1964",
+  "text": "Megastructures also have a useful external marker: the Kardashev scale, proposed by Soviet astronomer Nikolai Kardashev in 1964, sorts civilisations by the power they can command, from planetary to stellar scales .",
+  "markers": [
+   10
+  ],
+  "page": "/hard-science-fiction-and-the-engineering/",
+  "page_title": "Can Megastructures Move From Hard SF to Engineering?"
+ },
+ {
+  "year": 2021,
+  "date": "2021",
+  "text": "A 2021 arXiv study of swarm viability treats those as real questions rather than assuming a finished sphere .",
+  "markers": [
+   7
+  ],
+  "page": "/dyson-swarms/",
+  "page_title": "Dyson Swarms vs Shells: What Physics Allows"
+ },
+ {
+  "year": 2024,
+  "date": "2024",
+  "text": "Conference status presentations from 2024 and 2025 indicate that tether materials remain an active research topic rather than a settled choice .",
+  "markers": [
+   4,
+   5
+  ],
+  "page": "/space-elevators/",
+  "page_title": "Can a Space Elevator Ever Be Built?"
+ }
+]

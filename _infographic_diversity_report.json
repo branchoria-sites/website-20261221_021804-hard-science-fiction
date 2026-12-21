@@ -1,0 +1,100 @@
+{
+  "generated_at_utc": "2026-12-21T02:16:19.265623Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 3,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Hard_science_fiction_and_the_engin_9f8825_index",
+      "title": "Hard science fiction and the engineering of megast: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Hard_science_fiction_and_the_engin_9f8825",
+      "title": "Can Megastructures Move From Hard SF to Engineering?",
+      "infographic_count": 3,
+      "templates": [
+        "list_vertical",
+        "versus",
+        "fact_box_sidebar"
+      ],
+      "roles": [
+        "summary",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Megastructure Engineering Plausibility Ladder",
+        "Critical Megastructure Engineering Bottlenecks",
+        "Hard Science Fiction Megastructure Realism"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.333,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+      "title": "Dyson Swarms vs Shells: What Physics Allows",
+      "infographic_count": 3,
+      "templates": [
+        "comparison_columns",
+        "timeline_chain",
+        "pyramid_levels"
+      ],
+      "roles": [
+        "comparison",
+        "chronology",
+        "taxonomy"
+      ],
+      "titles": [
+        "Dyson Swarm vs Solid Shell",
+        "Dyson Swarm Engineering Milestones",
+        "Megastructure Types in Science Fiction"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.286,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+      "title": "Can a Space Elevator Ever Be Built?",
+      "infographic_count": 3,
+      "templates": [
+        "cards_grid",
+        "quadrant",
+        "process_steps"
+      ],
+      "roles": [
+        "summary",
+        "comparison",
+        "process"
+      ],
+      "titles": [
+        "Candidate Space Elevator Tether Materials",
+        "Earth vs. Lunar Tether Scales",
+        "Space Elevator System Dynamics"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.286,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

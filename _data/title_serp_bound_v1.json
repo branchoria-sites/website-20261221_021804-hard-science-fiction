@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 4,
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Hard_science_fiction_and_the_engin_9f8825_index",
+   "title": "Hard science fiction and the engineering of megast: All Topics",
+   "char_count": 62,
+   "bound": 60,
+   "derived_serp_title": "Hard science fiction and the engineering of megast: All",
+   "seo_title_set": true
+  }
+ ]
+}

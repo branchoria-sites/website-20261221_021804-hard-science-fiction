@@ -1,0 +1,354 @@
+{
+  "generated_at_utc": "2026-12-21T02:16:19.274833Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 4,
+    "visible_pages": 4,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 9,
+    "inline_internal_target_page_count": 3,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 4,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.25,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 9,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 4,
+    "visible_pages_with_related_report_panel": 3,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 75.0,
+    "average_related_report_links_per_visible_page": 2.25,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 29
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "title": "All Topics",
+        "permalink": "/hard-science-fiction-and-the-engineering-of-megast/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "title": "All Topics",
+        "permalink": "/hard-science-fiction-and-the-engineering-of-megast/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "Hard_science_fiction_and_the_engin_9f8825",
+        "title": "Can Megastructures Move From Hard SF to Engineering?",
+        "permalink": "/hard-science-fiction-and-the-engineering/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "title": "Dyson Swarms vs Shells: What Physics Allows",
+        "permalink": "/dyson-swarms/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "title": "Space Elevators",
+        "permalink": "/space-elevators/",
+        "inline_inbound_count": 3
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "title": "All Topics",
+        "permalink": "/hard-science-fiction-and-the-engineering-of-megast/contents/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Hard_science_fiction_and_the_engin_9f8825",
+        "title": "Can Megastructures Move From Hard SF to Engineering?",
+        "permalink": "/hard-science-fiction-and-the-engineering/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "title": "Dyson Swarms vs Shells: What Physics Allows",
+        "permalink": "/dyson-swarms/",
+        "related_panel_inbound_count": 2
+      },
+      {
+        "basename": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "title": "Space Elevators",
+        "permalink": "/space-elevators/",
+        "related_panel_inbound_count": 2
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "child"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "type": "child"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "child"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "parent"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "sibling"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "ancestor"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "parent"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "sibling"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "ancestor"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "parent"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "ancestor"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "related_report"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "related_report"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "related_report"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "related_report"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "related_report"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "related_report"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_dyson_swarm_physics_4f05ca",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Hard_science_fiction_and_the_engin_9f8825_space_elevator_limits_2ee9d3",
+        "to": "Hard_science_fiction_and_the_engin_9f8825_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

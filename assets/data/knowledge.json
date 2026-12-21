@@ -1,0 +1,2091 @@
+{
+ "schema": "phoenix-knowledge/1",
+ "page_count": 3,
+ "source_count": 28,
+ "pages": [
+  {
+   "url": "/hard-science-fiction-and-the-engineering/",
+   "title": "Can Megastructures Move From Hard SF to Engineering?",
+   "description": "Hard science fiction treats megastructures less as scenery than as stress tests.",
+   "word_count": 1233,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "What “hard” means at planetary scale"
+    },
+    {
+     "level": 2,
+     "text": "Four designs, four different bottlenecks"
+    },
+    {
+     "level": 2,
+     "text": "The limits that actually bind: strength, heat and stability"
+    },
+    {
+     "level": 2,
+     "text": "What the fiction gets right—and what it quietly invents"
+    },
+    {
+     "level": 2,
+     "text": "A plausibility ladder—and four questions to ask"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 55,
+   "unique_sources": 10,
+   "modality_counts": {
+    "statement": 48,
+    "reported_fact": 1,
+    "speculation": 3
+   }
+  },
+  {
+   "url": "/dyson-swarms/",
+   "title": "Dyson Swarms vs Shells: What Physics Allows",
+   "description": "A Dyson swarm is a cloud of independent collectors, while a solid Dyson shell or Ringworld needs physics fiction rarely supplies.",
+   "word_count": 961,
+   "section_count": 8,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The verdict in four comparisons"
+    },
+    {
+     "level": 2,
+     "text": "Why a swarm is the more defensible proposal"
+    },
+    {
+     "level": 2,
+     "text": "Why a solid shell and a Ringworld are not engineering forecasts"
+    },
+    {
+     "level": 2,
+     "text": "Infrared searches: the swarm leaves a detectable signature"
+    },
+    {
+     "level": 2,
+     "text": "How hard SF uses the difference"
+    },
+    {
+     "level": 2,
+     "text": "What would change the verdict"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 53,
+   "unique_sources": 9,
+   "modality_counts": {
+    "statement": 35,
+    "speculation": 4,
+    "inference": 1,
+    "reported_fact": 1
+   }
+  },
+  {
+   "url": "/space-elevators/",
+   "title": "Can a Space Elevator Ever Be Built?",
+   "description": "A space elevator depends on a tether light and strong enough to hold itself up, a limit fiction often solves with invented materials.",
+   "word_count": 956,
+   "section_count": 7,
+   "sections": [
+    {
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "level": 2,
+     "text": "The tether decision in one comparison"
+    },
+    {
+     "level": 2,
+     "text": "Why taper and load decide the material question"
+    },
+    {
+     "level": 2,
+     "text": "Climbers, power and maintenance make the tether a system"
+    },
+    {
+     "level": 2,
+     "text": "Fiction’s material fix versus current research"
+    },
+    {
+     "level": 2,
+     "text": "What would change the engineering verdict"
+    },
+    {
+     "level": 2,
+     "text": "Endnotes"
+    }
+   ],
+   "citation_count": 44,
+   "unique_sources": 10,
+   "modality_counts": {
+    "statement": 34,
+    "inference": 2,
+    "speculation": 4
+   }
+  }
+ ],
+ "sources": [
+  {
+   "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+   "label": "“Dyson sphere",
+   "domain": "en.wikipedia.org",
+   "cited_by": 33
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+   "label": "“Space elevators in fiction",
+   "domain": "en.wikipedia.org",
+   "cited_by": 9
+  },
+  {
+   "href": "https://arxiv.org/abs/2109.11443",
+   "label": "“Viability of a Dyson Swarm as a Form of Dyson Sphere.” https://arxiv.org/abs/2109.11443. Accessed December 21, 2026",
+   "domain": "arxiv.org",
+   "cited_by": 9
+  },
+  {
+   "href": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+   "label": "“Megastructures",
+   "domain": "warwick.ac.uk",
+   "cited_by": 8
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Ringworld",
+   "label": "“Ringworld",
+   "domain": "en.wikipedia.org",
+   "cited_by": 8
+  },
+  {
+   "href": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+   "label": "“Megastructures in Sci-Fi: Ringworlds, Dyson Spheres & More.” https://fiveminread.com/articles/megastructures-in-science-fiction/. Accessed December 21, 2026",
+   "domain": "fiveminread.com",
+   "cited_by": 7
+  },
+  {
+   "href": "https://doi.org/10.1515/9781400848362-019",
+   "label": "“CHAPTER NINETEEN. DYSON SPHERES AND RINGWORLDS.” https://doi.org/10.1515/9781400848362-019. Accessed December 21, 2026",
+   "domain": "doi.org",
+   "cited_by": 7
+  },
+  {
+   "href": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+   "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates. Accessed December 21, 2026",
+   "domain": "researchgate.net",
+   "cited_by": 6
+  },
+  {
+   "href": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+   "label": "“Conditions at the interface between the space elevator tether and its...”. https://www.sciencedirect.com/science/article/pii/S0094576523003466. Accessed December 21, 2026",
+   "domain": "sciencedirect.com",
+   "cited_by": 6
+  },
+  {
+   "href": "https://www.sciencefocus.com/space/dyson-spheres",
+   "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy.” https://www.sciencefocus.com/space/dyson-spheres. Accessed December 21, 2026",
+   "domain": "sciencefocus.com",
+   "cited_by": 5
+  },
+  {
+   "href": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+   "label": "“Dyson Spheres: The Physics and Engineering Challenges Behind Sci‑Fi’s Favorite Megastructure.” https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm. Accessed December 21, 2026",
+   "domain": "techtimes.com",
+   "cited_by": 5
+  },
+  {
+   "href": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+   "label": "“Space Elevator Tethers: Nanotubes, Graphene, Zylon \\| Orbit Codex.” https://orbitcodex.com/knowledge-base/space-elevator-tether-materials. Accessed December 21, 2026",
+   "domain": "orbitcodex.com",
+   "cited_by": 5
+  },
+  {
+   "href": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+   "label": "“Dyson Spheres and Megastructures: The Ultimate Engineering Challenge.” https://spaceodysseyhub.com/articles/dyson-spheres-megastructures. Accessed December 21, 2026",
+   "domain": "spaceodysseyhub.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.isec.org/space-elevator-tether-materials",
+   "label": "“Space Elevator Tether Materials: Graphene \\| ISEC.” https://www.isec.org/space-elevator-tether-materials. Accessed December 21, 2026",
+   "domain": "isec.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf",
+   "label": "“2024ISDC-08 Space Elevator Tether Materials.” https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf. Accessed December 21, 2026",
+   "domain": "static1.squarespace.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf",
+   "label": "“ISDC2025-07 Status of Space Elevator Tether Materials.” https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf. Accessed December 21, 2026",
+   "domain": "static1.squarespace.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://www.sciencedirect.com/science/article/pii/S0094576523001704",
+   "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.sciencedirect.com/science/article/pii/S0094576523001704. Accessed December 21, 2026",
+   "domain": "sciencedirect.com",
+   "cited_by": 4
+  },
+  {
+   "href": "https://doi.org/10.2514/6.1989-1580",
+   "label": "“A design for a Space Station tethered elevator.” https://doi.org/10.2514/6.1989-1580. Accessed December 21, 2026",
+   "domain": "doi.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://doi.org/10.2514/6.1989-1614",
+   "label": "“Material transport between LEO and the moon using tethers.” https://doi.org/10.2514/6.1989-1614. Accessed December 21, 2026",
+   "domain": "doi.org",
+   "cited_by": 4
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/Kardashev_scale",
+   "label": "“Kardashev scale",
+   "domain": "en.wikipedia.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://www.isec.org/tether-materials",
+   "label": "“Tether Materials: Research Papers \\| ISEC.” https://www.isec.org/tether-materials. Accessed December 21, 2026",
+   "domain": "isec.org",
+   "cited_by": 3
+  },
+  {
+   "href": "https://danielarthursmith.com/megastructures-hard-sf-anthology/",
+   "label": "“Megastructures: a hard science fiction anthology.” https://danielarthursmith.com/megastructures-hard-sf-anthology/. Accessed December 21, 2026",
+   "domain": "danielarthursmith.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://scifilogic.com/biggest-megastructure-in-science-fiction/",
+   "label": "“6 Biggest Megastructure in All Science Fiction",
+   "domain": "scifilogic.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://silentguardianbooks.com/dyson-swarm-vs-dyson-sphere/",
+   "label": "“Dyson Swarm vs Dyson Sphere: Key Differences.” https://silentguardianbooks.com/dyson-swarm-vs-dyson-sphere/. Accessed December 21, 2026",
+   "domain": "silentguardianbooks.com",
+   "cited_by": 2
+  },
+  {
+   "href": "https://www.numberanalytics.com/blog/megastructures-in-science-fiction",
+   "label": "“Megastructures in Science Fiction",
+   "domain": "numberanalytics.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://en.wikipedia.org/wiki/The_Quantum_Thief",
+   "label": "“The Quantum Thief",
+   "domain": "en.wikipedia.org",
+   "cited_by": 1
+  },
+  {
+   "href": "https://silentguardianbooks.com/what-is-a-dyson-sphere/",
+   "label": "“What Is a Dyson Sphere? Sci-Fi Megastructure Guide.” https://silentguardianbooks.com/what-is-a-dyson-sphere/. Accessed December 21, 2026",
+   "domain": "silentguardianbooks.com",
+   "cited_by": 1
+  },
+  {
+   "href": "https://scifi2go.com/concepts/what-is-a-dyson-sphere/",
+   "label": "“What is a Dyson sphere? Surrounding a star",
+   "domain": "scifi2go.com",
+   "cited_by": 1
+  }
+ ],
+ "claims": [
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "The most useful examples—Larry Niven’s Ringworld, Freeman Dyson’s swarm idea, the space elevator, the O’Neill cylinder and the orbital ring—sit at different points on that scale .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    6,
+    8,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+     "domain": "warwick.ac.uk",
+     "label": "“Megastructures"
+    },
+    {
+     "marker": 2,
+     "href": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+     "domain": "fiveminread.com",
+     "label": "“Megastructures in Sci-Fi: Ringworlds, Dyson Spheres & More.” https://fiveminread.com/articles/megastructures-in-science-fiction/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/Ringworld",
+     "domain": "en.wikipedia.org",
+     "label": "“Ringworld"
+    },
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+     "domain": "en.wikipedia.org",
+     "label": "“Space elevators in fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "The genre earns its “hard” label when those constraints shape the plot and the society that builds the object, rather than when the object is merely very large .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+     "domain": "warwick.ac.uk",
+     "label": "“Megastructures"
+    },
+    {
+     "marker": 4,
+     "href": "https://danielarthursmith.com/megastructures-hard-sf-anthology/",
+     "domain": "danielarthursmith.com",
+     "label": "“Megastructures: a hard science fiction anthology.” https://danielarthursmith.com/megastructures-hard-sf-anthology/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "That distinction matters because popular lists often rank megastructures by size, while engineering ranks them by loads, heat and failure modes .",
+   "modality": "statement",
+   "markers": [
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://scifilogic.com/biggest-megastructure-in-science-fiction/",
+     "domain": "scifilogic.com",
+     "label": "“6 Biggest Megastructure in All Science Fiction"
+    },
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A story is harder when its central device is constrained by known physics, has explicit costs, and fails in ways the characters must anticipate; a story is softer when the megastructure is a backdrop with the properties the plot needs .",
+   "modality": "statement",
+   "markers": [
+    1
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+     "domain": "warwick.ac.uk",
+     "label": "“Megastructures"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "Megastructures also have a useful external marker: the Kardashev scale, proposed by Soviet astronomer Nikolai Kardashev in 1964, sorts civilisations by the power they can command, from planetary to stellar scales .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://en.wikipedia.org/wiki/Kardashev_scale",
+     "domain": "en.wikipedia.org",
+     "label": "“Kardashev scale"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "That makes a Dyson swarm a power and detectability concept as much as a building concept .",
+   "modality": "statement",
+   "markers": [
+    6,
+    10
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 10,
+     "href": "https://en.wikipedia.org/wiki/Kardashev_scale",
+     "domain": "en.wikipedia.org",
+     "label": "“Kardashev scale"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A structure does not have to be a single object to count: a swarm of independent collectors, a chain of rotating habitats, or a tether with climbers can all be megastructures in the engineering sense .",
+   "modality": "statement",
+   "markers": [
+    2,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+     "domain": "fiveminread.com",
+     "label": "“Megastructures in Sci-Fi: Ringworlds, Dyson Spheres & More.” https://fiveminread.com/articles/megastructures-in-science-fiction/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "The decisive problem is the tether: it must support its own weight while carrying loads, which pushes designers toward materials with extreme strength-to-weight ratios .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+     "domain": "en.wikipedia.org",
+     "label": "“Space elevators in fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "Fiction has often supplied that material by fiat or by handwaving .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+     "domain": "en.wikipedia.org",
+     "label": "“Space elevators in fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "The physics of rotation is familiar; the difficulties are scale—radiation shielding, thermal balance, closed life support, manufacturing and maintenance .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+     "domain": "warwick.ac.uk",
+     "label": "“Megastructures"
+    },
+    {
+     "marker": 2,
+     "href": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+     "domain": "fiveminread.com",
+     "label": "“Megastructures in Sci-Fi: Ringworlds, Dyson Spheres & More.” https://fiveminread.com/articles/megastructures-in-science-fiction/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A solid shell is a different proposition: it would be gravitationally unstable and thermally awkward, so serious discussion treats Dyson’s proposal as a swarm or cloud rather than a rigid sphere .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "It remains a conceptual engineering proposal rather than a built system .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+     "domain": "fiveminread.com",
+     "label": "“Megastructures in Sci-Fi: Ringworlds, Dyson Spheres & More.” https://fiveminread.com/articles/megastructures-in-science-fiction/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.numberanalytics.com/blog/megastructures-in-science-fiction",
+     "domain": "numberanalytics.com",
+     "label": "“Megastructures in Science Fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "Niven’s stellar-scale band uses rotation for gravity and requires a fictional material, “scrith”, plus active station-keeping; without such a material and control system it is not engineering in the ordinary sense .",
+   "modality": "reported_fact",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/Ringworld",
+     "domain": "en.wikipedia.org",
+     "label": "“Ringworld"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "Real fibres such as carbon nanotubes are promising in principle, but have not been demonstrated in the necessary defect-free lengths and bulk forms .",
+   "modality": "speculation",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+     "domain": "en.wikipedia.org",
+     "label": "“Space elevators in fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "Niven’s scrith is a narrative fix; it tells the reader that the engineering has been solved by inventing a material .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/Ringworld",
+     "domain": "en.wikipedia.org",
+     "label": "“Ringworld"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A Dyson swarm’s waste heat would appear in the infrared, which is why searches for such structures look for anomalous infrared excess .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A solid shell has the added problem that its inner surface is heated by the star and its outer surface must radiate; without active transport or other mechanisms, the temperature problem is severe .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A Ringworld must stay centred on its star; small displacements can grow, so the design needs active control or a very special configuration .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/Ringworld",
+     "domain": "en.wikipedia.org",
+     "label": "“Ringworld"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A Dyson swarm avoids a single rigid shell but creates a traffic, collision and control problem .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "An O’Neill cylinder must manage spin, attitude, shielding and life support over decades, not just during construction .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+     "domain": "warwick.ac.uk",
+     "label": "“Megastructures"
+    },
+    {
+     "marker": 2,
+     "href": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+     "domain": "fiveminread.com",
+     "label": "“Megastructures in Sci-Fi: Ringworlds, Dyson Spheres & More.” https://fiveminread.com/articles/megastructures-in-science-fiction/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "Niven’s Ringworld is the classic example: the ring is not just huge, it is a machine with a history, a material problem and a stability problem .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/Ringworld",
+     "domain": "en.wikipedia.org",
+     "label": "“Ringworld"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "Clarke’s The Fountains of Paradise treated a space elevator as a public works project, with politics, weather and engineering risk, rather than a magic staircase .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+     "domain": "en.wikipedia.org",
+     "label": "“Space elevators in fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "Dyson’s original proposal is a useful corrective to fictional literalism: the scientific idea was to look for infrared signatures of artificial stellar harvesting, not to build a solid sphere .",
+   "modality": "statement",
+   "markers": [
+    6
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "O’Neill cylinders entered the genre from engineering advocacy as much as from fiction: the rotating colony was proposed as a way to build a permanent off-Earth society from modest materials and incremental construction .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+     "domain": "warwick.ac.uk",
+     "label": "“Megastructures"
+    },
+    {
+     "marker": 2,
+     "href": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+     "domain": "fiveminread.com",
+     "label": "“Megastructures in Sci-Fi: Ringworlds, Dyson Spheres & More.” https://fiveminread.com/articles/megastructures-in-science-fiction/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "Contemporary hard SF still uses the megastructure label self-consciously, as in anthologies devoted to the theme .",
+   "modality": "statement",
+   "markers": [
+    4
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://danielarthursmith.com/megastructures-hard-sf-anthology/",
+     "domain": "danielarthursmith.com",
+     "label": "“Megastructures: a hard science fiction anthology.” https://danielarthursmith.com/megastructures-hard-sf-anthology/. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "At the same time, much space opera uses megastructures as scenery; the structure’s mass and energy are not connected to its maintenance or politics .",
+   "modality": "statement",
+   "markers": [
+    5
+   ],
+   "refs": [
+    {
+     "marker": 5,
+     "href": "https://scifilogic.com/biggest-megastructure-in-science-fiction/",
+     "domain": "scifilogic.com",
+     "label": "“6 Biggest Megastructure in All Science Fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A useful contrast is The Quantum Thief, where city-scale systems are entangled with computation, privacy and memory rather than with steel and radiators; that is a different kind of hardness and should not be mistaken for an engineering manual .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://en.wikipedia.org/wiki/The_Quantum_Thief",
+     "domain": "en.wikipedia.org",
+     "label": "“The Quantum Thief"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "The physics used in these designs—orbital motion, centrifugal gravity, solar power and radiative cooling—is standard; the gap is scale, reliability and cost .",
+   "modality": "statement",
+   "markers": [
+    1,
+    6,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+     "domain": "warwick.ac.uk",
+     "label": "“Megastructures"
+    },
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+     "domain": "en.wikipedia.org",
+     "label": "“Space elevators in fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "Modular rotating habitats, lunar or asteroid resource extraction, robotic assembly and small-scale solar-collector swarms are design studies rather than existing systems .",
+   "modality": "statement",
+   "markers": [
+    2,
+    6,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://fiveminread.com/articles/megastructures-in-science-fiction/",
+     "domain": "fiveminread.com",
+     "label": "“Megastructures in Sci-Fi: Ringworlds, Dyson Spheres & More.” https://fiveminread.com/articles/megastructures-in-science-fiction/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+     "domain": "en.wikipedia.org",
+     "label": "“Space elevators in fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A full space elevator, a full O’Neill cylinder city, an orbital ring, a stellar Dyson swarm and a Ringworld all require materials, manufacturing, control and energy budgets far beyond demonstrated practice .",
+   "modality": "statement",
+   "markers": [
+    6,
+    8,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/Ringworld",
+     "domain": "en.wikipedia.org",
+     "label": "“Ringworld"
+    },
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+     "domain": "en.wikipedia.org",
+     "label": "“Space elevators in fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A solid Dyson shell and Niven’s Ringworld require either nonexistent materials or active support and stability solutions; they are best read as thought experiments, not forecasts .",
+   "modality": "speculation",
+   "markers": [
+    6,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/Ringworld",
+     "domain": "en.wikipedia.org",
+     "label": "“Ringworld"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "A story that answers these is doing hard-SF work even if the answer is “we invented a material”; a story that ignores them is using the megastructure as stage design .",
+   "modality": "statement",
+   "markers": [
+    1,
+    6,
+    8,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://warwick.ac.uk/fac/sci/physics/research/astro/people/stanway/sciencefiction/cosmicstories/megastructures/",
+     "domain": "warwick.ac.uk",
+     "label": "“Megastructures"
+    },
+    {
+     "marker": 6,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 8,
+     "href": "https://en.wikipedia.org/wiki/Ringworld",
+     "domain": "en.wikipedia.org",
+     "label": "“Ringworld"
+    },
+    {
+     "marker": 9,
+     "href": "https://en.wikipedia.org/wiki/Space_elevators_in_fiction",
+     "domain": "en.wikipedia.org",
+     "label": "“Space elevators in fiction"
+    }
+   ]
+  },
+  {
+   "page": "/hard-science-fiction-and-the-engineering/",
+   "text": "The Kardashev scale adds a final check: the power budget is not just a number but a social fact, because someone must build, fuel and repair the system .",
+   "modality": "statement",
+   "markers": [
+    10
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://en.wikipedia.org/wiki/Kardashev_scale",
+     "domain": "en.wikipedia.org",
+     "label": "“Kardashev scale"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "A swarm is a population of independent collectors or habitats in orbit, added in stages and each rejecting its own waste heat; a solid shell is a single rigid sphere around a star, and no demonstrated material or stabilisation system can make that work .",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2109.11443",
+     "domain": "arxiv.org",
+     "label": "“Viability of a Dyson Swarm as a Form of Dyson Sphere.” https://arxiv.org/abs/2109.11443. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Dyson’s original proposal is generally read as a swarm or cloud and as an infrared search target, not as a literal solid sphere .",
+   "modality": "statement",
+   "markers": [
+    2,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.sciencefocus.com/space/dyson-spheres",
+     "domain": "sciencefocus.com",
+     "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy.” https://www.sciencefocus.com/space/dyson-spheres. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "That matters because fiction often draws the shell or Ringworld, while the physics points toward many separate machines .",
+   "modality": "inference",
+   "markers": [
+    1,
+    3,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+     "domain": "techtimes.com",
+     "label": "“Dyson Spheres: The Physics and Engineering Challenges Behind Sci‑Fi’s Favorite Megastructure.” https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm. Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://silentguardianbooks.com/dyson-swarm-vs-dyson-sphere/",
+     "domain": "silentguardianbooks.com",
+     "label": "“Dyson Swarm vs Dyson Sphere: Key Differences.” https://silentguardianbooks.com/dyson-swarm-vs-dyson-sphere/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://doi.org/10.1515/9781400848362-019",
+     "domain": "doi.org",
+     "label": "“CHAPTER NINETEEN. DYSON SPHERES AND RINGWORLDS.” https://doi.org/10.1515/9781400848362-019. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Dyson swarm: many independent collectors or habitats in orbit, with local failures and incremental construction; the main problems are orbital control, collisions, station-keeping, manufacturing and heat rejection, not one huge load-bearing shell .",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2109.11443",
+     "domain": "arxiv.org",
+     "label": "“Viability of a Dyson Swarm as a Form of Dyson Sphere.” https://arxiv.org/abs/2109.11443. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Solid Dyson shell: one continuous sphere enclosing a star; it would face coupled gravitational, thermal and stability problems, and would need active support or an undeveloped structural material .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+     "domain": "techtimes.com",
+     "label": "“Dyson Spheres: The Physics and Engineering Challenges Behind Sci‑Fi’s Favorite Megastructure.” https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm. Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 4,
+     "href": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+     "domain": "spaceodysseyhub.com",
+     "label": "“Dyson Spheres and Megastructures: The Ultimate Engineering Challenge.” https://spaceodysseyhub.com/articles/dyson-spheres-megastructures. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Ringworld: a ring-shaped world around a star rather than a sphere; it is a fictional cousin that relies on rotation and a structural solution fiction supplies rather than engineering demonstrates .",
+   "modality": "statement",
+   "markers": [
+    2,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 9,
+     "href": "https://doi.org/10.1515/9781400848362-019",
+     "domain": "doi.org",
+     "label": "“CHAPTER NINETEEN. DYSON SPHERES AND RINGWORLDS.” https://doi.org/10.1515/9781400848362-019. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "What astronomers look for: a star-harvesting swarm would convert starlight into waste heat and show an infrared excess; natural dust can produce a similar signature, so a candidate needs follow-up .",
+   "modality": "statement",
+   "markers": [
+    2,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.sciencefocus.com/space/dyson-spheres",
+     "domain": "sciencefocus.com",
+     "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy.” https://www.sciencefocus.com/space/dyson-spheres. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Each collector can be a separate spacecraft, so failure is local and capacity can in principle grow by adding units .",
+   "modality": "speculation",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2109.11443",
+     "domain": "arxiv.org",
+     "label": "“Viability of a Dyson Swarm as a Form of Dyson Sphere.” https://arxiv.org/abs/2109.11443. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "A full swarm would need orbital traffic control, collision avoidance, station-keeping, manufacturing at enormous scale and radiators to dump waste heat .",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2109.11443",
+     "domain": "arxiv.org",
+     "label": "“Viability of a Dyson Swarm as a Form of Dyson Sphere.” https://arxiv.org/abs/2109.11443. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "A 2021 arXiv study of swarm viability treats those as real questions rather than assuming a finished sphere .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2109.11443",
+     "domain": "arxiv.org",
+     "label": "“Viability of a Dyson Swarm as a Form of Dyson Sphere.” https://arxiv.org/abs/2109.11443. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "A swarm that intercepts a large share of starlight must re-radiate that energy; the resulting infrared excess is both an engineering constraint and the reason Dyson proposed looking for artificial stellar sources in the infrared .",
+   "modality": "statement",
+   "markers": [
+    2,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.sciencefocus.com/space/dyson-spheres",
+     "domain": "sciencefocus.com",
+     "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy.” https://www.sciencefocus.com/space/dyson-spheres. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "In a swarm, radiators can be distributed among units; in a solid shell, the entire surface is the radiator and must also carry the structural load .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "It faces a coupled set of problems: gravity pulls it inward, thermal expansion and temperature gradients stress it, and any displacement from perfect symmetry can grow unless active stabilisation corrects it .",
+   "modality": "statement",
+   "markers": [
+    2,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 4,
+     "href": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+     "domain": "spaceodysseyhub.com",
+     "label": "“Dyson Spheres and Megastructures: The Ultimate Engineering Challenge.” https://spaceodysseyhub.com/articles/dyson-spheres-megastructures. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "A Ringworld is a band, not a sphere; a solid sphere has to manage loads across its whole surface rather than relying on one equatorial ring’s rotation .",
+   "modality": "statement",
+   "markers": [
+    2,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 9,
+     "href": "https://doi.org/10.1515/9781400848362-019",
+     "domain": "doi.org",
+     "label": "“CHAPTER NINETEEN. DYSON SPHERES AND RINGWORLDS.” https://doi.org/10.1515/9781400848362-019. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "The usual fictional fix is a material with extraordinary properties or a station-keeping system that does the work; that is a narrative solution, not a demonstrated one .",
+   "modality": "statement",
+   "markers": [
+    1,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+     "domain": "techtimes.com",
+     "label": "“Dyson Spheres: The Physics and Engineering Challenges Behind Sci‑Fi’s Favorite Megastructure.” https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://doi.org/10.1515/9781400848362-019",
+     "domain": "doi.org",
+     "label": "“CHAPTER NINETEEN. DYSON SPHERES AND RINGWORLDS.” https://doi.org/10.1515/9781400848362-019. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Niven’s Ringworld is a famous cousin: a ring-shaped world around a star, not a sphere, and its habitability depends on rotation and on a structural solution that fiction supplies rather than engineering demonstrates .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://doi.org/10.1515/9781400848362-019",
+     "domain": "doi.org",
+     "label": "“CHAPTER NINETEEN. DYSON SPHERES AND RINGWORLDS.” https://doi.org/10.1515/9781400848362-019. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "The scholarly pairing of Dyson spheres and Ringworlds is useful because it shows the same pattern: fictional settings provide a surface to stand on, while physics asks what holds the surface up .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://doi.org/10.1515/9781400848362-019",
+     "domain": "doi.org",
+     "label": "“CHAPTER NINETEEN. DYSON SPHERES AND RINGWORLDS.” https://doi.org/10.1515/9781400848362-019. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "A sphere made of independently orbiting pieces is, by definition, a swarm; a rigid shell is a different and much less plausible claim .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "A star surrounded by collectors would convert starlight into waste heat and show an excess of infrared radiation; astronomers can search for that excess .",
+   "modality": "statement",
+   "markers": [
+    2,
+    8
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 8,
+     "href": "https://www.sciencefocus.com/space/dyson-spheres",
+     "domain": "sciencefocus.com",
+     "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy.” https://www.sciencefocus.com/space/dyson-spheres. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Natural dust also produces infrared excess, so a candidate signal would need follow-up rather than a single measurement .",
+   "modality": "statement",
+   "markers": [
+    8
+   ],
+   "refs": [
+    {
+     "marker": 8,
+     "href": "https://www.sciencefocus.com/space/dyson-spheres",
+     "domain": "sciencefocus.com",
+     "label": "“Dyson spheres: How humans (and aliens) could capture a star’s energy.” https://www.sciencefocus.com/space/dyson-spheres. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "This search logic fits a swarm better than a solid shell because the swarm is a cloud of separate collectors and radiators .",
+   "modality": "statement",
+   "markers": [
+    2
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Fiction often prefers the shell or Ringworld because it gives a continuous surface, weather, horizons and drama; those are narrative advantages, not engineering evidence .",
+   "modality": "reported_fact",
+   "markers": [
+    3,
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 3,
+     "href": "https://silentguardianbooks.com/dyson-swarm-vs-dyson-sphere/",
+     "domain": "silentguardianbooks.com",
+     "label": "“Dyson Swarm vs Dyson Sphere: Key Differences.” https://silentguardianbooks.com/dyson-swarm-vs-dyson-sphere/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://silentguardianbooks.com/what-is-a-dyson-sphere/",
+     "domain": "silentguardianbooks.com",
+     "label": "“What Is a Dyson Sphere? Sci-Fi Megastructure Guide.” https://silentguardianbooks.com/what-is-a-dyson-sphere/. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://scifi2go.com/concepts/what-is-a-dyson-sphere/",
+     "domain": "scifi2go.com",
+     "label": "“What is a Dyson sphere? Surrounding a star"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Harder treatments use the swarm’s modularity or acknowledge the shell’s instability, turning the constraint into plot or world-building .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+     "domain": "techtimes.com",
+     "label": "“Dyson Spheres: The Physics and Engineering Challenges Behind Sci‑Fi’s Favorite Megastructure.” https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm. Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+     "domain": "spaceodysseyhub.com",
+     "label": "“Dyson Spheres and Megastructures: The Ultimate Engineering Challenge.” https://spaceodysseyhub.com/articles/dyson-spheres-megastructures. Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2109.11443",
+     "domain": "arxiv.org",
+     "label": "“Viability of a Dyson Swarm as a Form of Dyson Sphere.” https://arxiv.org/abs/2109.11443. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "If yes, the story is a thought experiment; if no, it is closer to an engineering proposal .",
+   "modality": "speculation",
+   "markers": [
+    2,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 9,
+     "href": "https://doi.org/10.1515/9781400848362-019",
+     "domain": "doi.org",
+     "label": "“CHAPTER NINETEEN. DYSON SPHERES AND RINGWORLDS.” https://doi.org/10.1515/9781400848362-019. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "It would need a credible load path, active stabilisation, thermal management and a construction sequence that does not fail before completion .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    4
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm",
+     "domain": "techtimes.com",
+     "label": "“Dyson Spheres: The Physics and Engineering Challenges Behind Sci‑Fi’s Favorite Megastructure.” https://www.techtimes.com/articles/317367/20260529/dyson-spheres-physics-engineering-challenges-behind-scifis-favorite-megastructure.htm. Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 4,
+     "href": "https://spaceodysseyhub.com/articles/dyson-spheres-megastructures",
+     "domain": "spaceodysseyhub.com",
+     "label": "“Dyson Spheres and Megastructures: The Ultimate Engineering Challenge.” https://spaceodysseyhub.com/articles/dyson-spheres-megastructures. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Until those exist, a “shell” assembled from independent elements is just a swarm with extra steps .",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2109.11443",
+     "domain": "arxiv.org",
+     "label": "“Viability of a Dyson Swarm as a Form of Dyson Sphere.” https://arxiv.org/abs/2109.11443. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "For a swarm, the decisive milestones are orbital control, collision avoidance, manufacturing and heat rejection at scale .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2109.11443",
+     "domain": "arxiv.org",
+     "label": "“Viability of a Dyson Swarm as a Form of Dyson Sphere.” https://arxiv.org/abs/2109.11443. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/dyson-swarms/",
+   "text": "Those are difficult, but they are incremental engineering problems rather than one object of stellar scale .",
+   "modality": "statement",
+   "markers": [
+    2,
+    7
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://en.wikipedia.org/wiki/Dyson_sphere",
+     "domain": "en.wikipedia.org",
+     "label": "“Dyson sphere"
+    },
+    {
+     "marker": 7,
+     "href": "https://arxiv.org/abs/2109.11443",
+     "domain": "arxiv.org",
+     "label": "“Viability of a Dyson Swarm as a Form of Dyson Sphere.” https://arxiv.org/abs/2109.11443. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "Current work identifies carbon nanotubes, graphene and Zylon among candidate materials, but it also treats the tether–climber interface and elastic oscillations as unresolved system problems .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3,
+    7,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+     "domain": "orbitcodex.com",
+     "label": "“Space Elevator Tethers: Nanotubes, Graphene, Zylon \\| Orbit Codex.” https://orbitcodex.com/knowledge-base/space-elevator-tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.isec.org/space-elevator-tether-materials",
+     "domain": "isec.org",
+     "label": "“Space Elevator Tether Materials: Graphene \\| ISEC.” https://www.isec.org/space-elevator-tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.isec.org/tether-materials",
+     "domain": "isec.org",
+     "label": "“Tether Materials: Research Papers \\| ISEC.” https://www.isec.org/tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+     "domain": "researchgate.net",
+     "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+     "domain": "sciencedirect.com",
+     "label": "“Conditions at the interface between the space elevator tether and its...”. https://www.sciencedirect.com/science/article/pii/S0094576523003466. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "The engineering verdict is therefore conditional: a full Earth elevator fails at the tether unless a material with exceptional specific strength—strength per unit mass—can be made in long, defect-tolerant form; a fictional fix that simply invents that material removes the problem by assumption .",
+   "modality": "inference",
+   "markers": [
+    4,
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf",
+     "domain": "static1.squarespace.com",
+     "label": "“2024ISDC-08 Space Elevator Tether Materials.” https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf",
+     "domain": "static1.squarespace.com",
+     "label": "“ISDC2025-07 Status of Space Elevator Tether Materials.” https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0094576523001704",
+     "domain": "sciencedirect.com",
+     "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.sciencedirect.com/science/article/pii/S0094576523001704. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "Shorter tethers operating from a space station or between low Earth orbit and the Moon are more tractable because they avoid the worst of Earth’s gravity well .",
+   "modality": "statement",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://doi.org/10.2514/6.1989-1580",
+     "domain": "doi.org",
+     "label": "“A design for a Space Station tethered elevator.” https://doi.org/10.2514/6.1989-1580. Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://doi.org/10.2514/6.1989-1614",
+     "domain": "doi.org",
+     "label": "“Material transport between LEO and the moon using tethers.” https://doi.org/10.2514/6.1989-1614. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "Candidate materials are named in current surveys, but no source here reports a demonstrated Earth-length tether .",
+   "modality": "statement",
+   "markers": [
+    1,
+    4,
+    5,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+     "domain": "orbitcodex.com",
+     "label": "“Space Elevator Tethers: Nanotubes, Graphene, Zylon \\| Orbit Codex.” https://orbitcodex.com/knowledge-base/space-elevator-tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 4,
+     "href": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf",
+     "domain": "static1.squarespace.com",
+     "label": "“2024ISDC-08 Space Elevator Tether Materials.” https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf",
+     "domain": "static1.squarespace.com",
+     "label": "“ISDC2025-07 Status of Space Elevator Tether Materials.” https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0094576523001704",
+     "domain": "sciencedirect.com",
+     "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.sciencedirect.com/science/article/pii/S0094576523001704. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "These were studied as engineering concepts in the late 1980s and remain a more incremental route .",
+   "modality": "statement",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://doi.org/10.2514/6.1989-1580",
+     "domain": "doi.org",
+     "label": "“A design for a Space Station tethered elevator.” https://doi.org/10.2514/6.1989-1580. Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://doi.org/10.2514/6.1989-1614",
+     "domain": "doi.org",
+     "label": "“Material transport between LEO and the moon using tethers.” https://doi.org/10.2514/6.1989-1614. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "That is a legitimate narrative device, but it is not evidence that the material exists .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf",
+     "domain": "static1.squarespace.com",
+     "label": "“2024ISDC-08 Space Elevator Tether Materials.” https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf",
+     "domain": "static1.squarespace.com",
+     "label": "“ISDC2025-07 Status of Space Elevator Tether Materials.” https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "Current research agenda: the live questions are candidate fibres, tether taper and load, the climber interface, and elastic oscillations—not just a headline strength figure .",
+   "modality": "statement",
+   "markers": [
+    2,
+    3,
+    7,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 2,
+     "href": "https://www.isec.org/space-elevator-tether-materials",
+     "domain": "isec.org",
+     "label": "“Space Elevator Tether Materials: Graphene \\| ISEC.” https://www.isec.org/space-elevator-tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.isec.org/tether-materials",
+     "domain": "isec.org",
+     "label": "“Tether Materials: Research Papers \\| ISEC.” https://www.isec.org/tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+     "domain": "researchgate.net",
+     "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+     "domain": "sciencedirect.com",
+     "label": "“Conditions at the interface between the space elevator tether and its...”. https://www.sciencedirect.com/science/article/pii/S0094576523003466. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "One tether-materials overview names nanotubes, graphene and Zylon ; ISEC’s materials pages focus on graphene ; and a research-paper collection and an overview paper frame current candidates as an open materials problem .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+     "domain": "orbitcodex.com",
+     "label": "“Space Elevator Tethers: Nanotubes, Graphene, Zylon \\| Orbit Codex.” https://orbitcodex.com/knowledge-base/space-elevator-tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.isec.org/space-elevator-tether-materials",
+     "domain": "isec.org",
+     "label": "“Space Elevator Tether Materials: Graphene \\| ISEC.” https://www.isec.org/space-elevator-tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 3,
+     "href": "https://www.isec.org/tether-materials",
+     "domain": "isec.org",
+     "label": "“Tether Materials: Research Papers \\| ISEC.” https://www.isec.org/tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0094576523001704",
+     "domain": "sciencedirect.com",
+     "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.sciencedirect.com/science/article/pii/S0094576523001704. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "Conference status presentations from 2024 and 2025 indicate that tether materials remain an active research topic rather than a settled choice .",
+   "modality": "statement",
+   "markers": [
+    4,
+    5
+   ],
+   "refs": [
+    {
+     "marker": 4,
+     "href": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf",
+     "domain": "static1.squarespace.com",
+     "label": "“2024ISDC-08 Space Elevator Tether Materials.” https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/6660d82d5def5e66eeef2a8c/1717622830191/2024ISDC-08+Space+Elevator+Tether+Materials.pdf. Accessed December 21, 2026"
+    },
+    {
+     "marker": 5,
+     "href": "https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf",
+     "domain": "static1.squarespace.com",
+     "label": "“ISDC2025-07 Status of Space Elevator Tether Materials.” https://static1.squarespace.com/static/5e35af40fb280744e1b16f7b/t/685c82cf12c6dd43dad13178/1750893276006/ISDC2025-07-Status-of-Space-Elevator-Tether-Materials.pdf. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "The climber introduces a moving load and a contact interface, and the literature treats the tether–climber interface as its own problem .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+     "domain": "sciencedirect.com",
+     "label": "“Conditions at the interface between the space elevator tether and its...”. https://www.sciencedirect.com/science/article/pii/S0094576523003466. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "Elastic oscillations are also studied explicitly, which matters because a long tether can respond dynamically to climber motion and disturbances rather than behaving as a rigid line .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+     "domain": "researchgate.net",
+     "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "Power delivery and waste-heat management are part of the same system, although the sources here focus on the interface and dynamics rather than demonstrating a complete power architecture .",
+   "modality": "statement",
+   "markers": [
+    7,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+     "domain": "researchgate.net",
+     "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+     "domain": "sciencedirect.com",
+     "label": "“Conditions at the interface between the space elevator tether and its...”. https://www.sciencedirect.com/science/article/pii/S0094576523003466. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "The more physically grounded workaround is to lower the gravitational demand: a tethered elevator from a space station, or a tether used for transport between low Earth orbit and the Moon, avoids the full Earth-surface-to-geostationary problem .",
+   "modality": "statement",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://doi.org/10.2514/6.1989-1580",
+     "domain": "doi.org",
+     "label": "“A design for a Space Station tethered elevator.” https://doi.org/10.2514/6.1989-1580. Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://doi.org/10.2514/6.1989-1614",
+     "domain": "doi.org",
+     "label": "“Material transport between LEO and the moon using tethers.” https://doi.org/10.2514/6.1989-1614. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "The sources here support the materials problem, the interface problem and the dynamics problem; they do not support a demonstrated Earth elevator .",
+   "modality": "statement",
+   "markers": [
+    1,
+    2,
+    7,
+    9
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+     "domain": "orbitcodex.com",
+     "label": "“Space Elevator Tethers: Nanotubes, Graphene, Zylon \\| Orbit Codex.” https://orbitcodex.com/knowledge-base/space-elevator-tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 2,
+     "href": "https://www.isec.org/space-elevator-tether-materials",
+     "domain": "isec.org",
+     "label": "“Space Elevator Tether Materials: Graphene \\| ISEC.” https://www.isec.org/space-elevator-tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 7,
+     "href": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+     "domain": "researchgate.net",
+     "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates. Accessed December 21, 2026"
+    },
+    {
+     "marker": 9,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+     "domain": "sciencedirect.com",
+     "label": "“Conditions at the interface between the space elevator tether and its...”. https://www.sciencedirect.com/science/article/pii/S0094576523003466. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "The tether-material literature points first to a candidate fibre with sufficient specific strength and defect tolerance .",
+   "modality": "statement",
+   "markers": [
+    1,
+    6
+   ],
+   "refs": [
+    {
+     "marker": 1,
+     "href": "https://orbitcodex.com/knowledge-base/space-elevator-tether-materials",
+     "domain": "orbitcodex.com",
+     "label": "“Space Elevator Tethers: Nanotubes, Graphene, Zylon \\| Orbit Codex.” https://orbitcodex.com/knowledge-base/space-elevator-tether-materials. Accessed December 21, 2026"
+    },
+    {
+     "marker": 6,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0094576523001704",
+     "domain": "sciencedirect.com",
+     "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.sciencedirect.com/science/article/pii/S0094576523001704. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "The climber-interface work points next to a reliable contact and load-transfer system .",
+   "modality": "statement",
+   "markers": [
+    9
+   ],
+   "refs": [
+    {
+     "marker": 9,
+     "href": "https://www.sciencedirect.com/science/article/pii/S0094576523003466",
+     "domain": "sciencedirect.com",
+     "label": "“Conditions at the interface between the space elevator tether and its...”. https://www.sciencedirect.com/science/article/pii/S0094576523003466. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "The oscillation work points to damping and control at tether scale .",
+   "modality": "statement",
+   "markers": [
+    7
+   ],
+   "refs": [
+    {
+     "marker": 7,
+     "href": "https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates",
+     "domain": "researchgate.net",
+     "label": "“Space elevator tether materials: An overview of the current candidates.” https://www.researchgate.net/publication/369858870_Space_elevator_tether_materials_An_overview_of_the_current_candidates. Accessed December 21, 2026"
+    }
+   ]
+  },
+  {
+   "page": "/space-elevators/",
+   "text": "And the shorter-tether studies show that an incremental path—station-based or lunar tethers—may be more useful than waiting for a single Earth-elevator material .",
+   "modality": "speculation",
+   "markers": [
+    10,
+    11
+   ],
+   "refs": [
+    {
+     "marker": 10,
+     "href": "https://doi.org/10.2514/6.1989-1580",
+     "domain": "doi.org",
+     "label": "“A design for a Space Station tethered elevator.” https://doi.org/10.2514/6.1989-1580. Accessed December 21, 2026"
+    },
+    {
+     "marker": 11,
+     "href": "https://doi.org/10.2514/6.1989-1614",
+     "domain": "doi.org",
+     "label": "“Material transport between LEO and the moon using tethers.” https://doi.org/10.2514/6.1989-1614. Accessed December 21, 2026"
+    }
+   ]
+  }
+ ]
+}

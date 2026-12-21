@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "page_count": 1,
+  "total_page_seconds": 20.7681,
+  "average_page_seconds": 20.7681,
+  "phase_totals_seconds": {
+    "media_svg": 13.5954,
+    "monetization": 6.6781,
+    "content_assembly": 0.241,
+    "quality_write": 0.1476,
+    "internal_links": 0.038,
+    "preparation": 0.0364,
+    "content_cleanup_final": 0.0274,
+    "youtube": 0.0036,
+    "content_cleanup_initial": 0.0006
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Hard_science_fiction_and_the_engin_9f8825",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 20.7681,
+      "phases": {
+        "preparation": 0.0364,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.038,
+        "content_cleanup_final": 0.0274,
+        "media_svg": 13.5954,
+        "youtube": 0.0036,
+        "content_assembly": 0.241,
+        "monetization": 6.6781,
+        "quality_write": 0.1476
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Hard_science_fiction_and_the_engin_9f8825",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 20.7681,
+      "phases": {
+        "preparation": 0.0364,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.038,
+        "content_cleanup_final": 0.0274,
+        "media_svg": 13.5954,
+        "youtube": 0.0036,
+        "content_assembly": 0.241,
+        "monetization": 6.6781,
+        "quality_write": 0.1476
+      }
+    }
+  ],
+  "timed_pages": 1,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 1,
+    "reused_pages": 2,
+    "rebuilt_pages": 1,
+    "error_pages": 0,
+    "page_work_wall_seconds": 28.0089,
+    "rebuilt_pages_per_minute": 2.1422,
+    "queued_rebuild_pages_per_minute": 2.1422,
+    "apparent_page_work_speedup": 0.7415,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 11.2656,
+    "worker_process_cpu_seconds": 11.2656,
+    "worker_thread_cpu_seconds": 11.2656,
+    "worker_cpu_to_wall_ratio": 0.4022,
+    "page_work_parallel_efficiency": 0.2472,
+    "worker_cpu_per_slot": 0.1341,
+    "youtube_cache_prepare": {
+      "entries": 11,
+      "updated": false,
+      "elapsed_seconds": 0.0009
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 1,
+      "successful_pages": 1,
+      "failed_pages": 0,
+      "worker_summary": {
+        "18876": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 20.7747,
+          "max_worker_seconds": 20.7747,
+          "total_worker_process_cpu_seconds": 11.2656,
+          "total_worker_thread_cpu_seconds": 11.2656,
+          "total_worker_cpu_seconds": 11.2656,
+          "last_base_name": "Hard_science_fiction_and_the_engin_9f8825"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Hard_science_fiction_and_the_engin_9f8825",
+          "level": 1,
+          "success": true,
+          "worker_pid": 18876,
+          "worker_duration_seconds": 20.7747,
+          "worker_process_cpu_seconds": 11.2656,
+          "worker_thread_cpu_seconds": 11.2656,
+          "total_seconds": 20.7681,
+          "worker_started_at_utc": "2026-12-21T02:15:45.054022Z",
+          "worker_finished_at_utc": "2026-12-21T02:16:05.822176Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 11.2656,
+      "total_worker_cpu_seconds": 11.2656,
+      "worker_process_cpu_seconds": 11.2656,
+      "worker_thread_cpu_seconds": 11.2656,
+      "total_worker_process_cpu_seconds": 11.2656,
+      "total_worker_thread_cpu_seconds": 11.2656
+    }
+  }
+}
